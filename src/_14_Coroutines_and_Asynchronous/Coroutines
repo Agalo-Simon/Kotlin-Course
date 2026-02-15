@@ -1,0 +1,41 @@
+Kotlin provides great support for asynchronous programming through coroutines,
+which are lightweight threads that can bw suspended and resumed.
+What are  coroutines?
+Coroutines are a way to perform asynchronous operation in Kotlin without blocking the main thread.
+They are lightweight threads that can  be suspended and resumed,allowing
+for efficient use of system resource.
+
+Coroutines allow developers to write a code that look synchronous but run asynchronously.
+
+How coroutines work?
+- Coroutines in Kotlin are created using the 'launch' function from the 'kotlin.coroutines' library.
+This function takes a lambda expression as a parameter, which defines the codes that will be executed
+asynchronously.Inside the lambda expression, developers can use suspend functions to pause the coroutine
+and resume it at later time.
+- When a suspend function is called inside a coroutine, the coroutine is suspended and the function execution
+ is paused.The coroutine can be resumed later once the suspend function has completed its work.
+- Coroutines can also be used with other coroutine builders, such ass 'async' and 'runBlocking' to perform more complex
+asynchronous operations. The 'async' builder is used to create a coroutine  that return a result, while 'runBlocking' is
+used to run a coroutine synchronously.
+
+
+Common Use Case for Coroutines.
+1. Performing network requests:
+    Coroutines can be used to make HTTP request to a server and process the response asynchronously.
+    This allowed developers to  fetch data from a remote server without blocking the main thread.
+2. Handling User input:
+    Coroutines can be used to process user input, such as button clicks or text input, in a responsive
+    and non-blocking manner.
+3. Performing database operations:
+    Coroutines can be used to perform database queries and updates in the background, avoiding blocking
+    the main threat and improving the performance of the application.
+
+4. Processing large datasets:
+    Coroutines can be used to process large datasets or perform computationally intensive tasks asynchronous,
+    ensuring that the application remains responsive and performs well.
+
+
+
+
+
+

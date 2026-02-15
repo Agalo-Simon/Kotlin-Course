@@ -1,0 +1,41 @@
+//=== Kotlin Data Structures =========//
+
+1. Arrays:
+    Arrays are a fundamental data structure in kotlin that can store a fixed-size
+    collection of elements of the same types.
+    To declare an array in Kotlin , you can use the arrayOf() function followed by the
+    elements enclosed in parenthesis.
+
+2. Lists:
+    Lists are another common data structure in Kotlin that represent an ordered collection
+    of elements. Kotlin provides two implementations of lists.
+    - MutableList: which allows you to modify an elements.
+    - ImmutableList: List which is read-only.
+
+3.  Maps:
+    Maps are keys-value pairs that allow you to store and retrieve data based on a unique key.
+    In Kotlin, you can create a map using the mapOf() function followed by the key-value pairs
+    enclosed in parentheses.
+    - You can access values in a map by using the get()function with the key as the arguments.
+    - Maps in Kotlin also support operations such as adding, removing and updating key-value pairs.
+
+4. Sets:
+    Sets are collections that store unique elements without duplicates. In Kotlin you can create
+    a set using the setOf() function followed by the elements enclosed in the parentheses.
+
+5.  Queues:
+    Queues are data structures that follow the FIFO principles, where elements are added to the back
+    and removed from the front. In Kotlin you can create a queue using  the ArrayDeque class, which provides
+    efficient  operations for adding, removing elements at booth ends of the queue.
+    - The ArrayDeque class in Kotlin also  provides other useful methods such as peek(), poll(), and offer()
+    for working with queues.
+
+6.  Stacks:
+    Stacks are data structures that follow the LIFO principle, where elements are added and removed from
+    the top of the stack. In Kotlin, you can create a stack using the Stack class, which provides methods
+    for pushing and popping elements.
+    - The Stack class in Kotlin also  provides other useful methods such as peek(), search(), and empty()
+    for working with stacks.
+
+In addition to these basic data structures, Kotlin also provides support for more advanced data structures
+such as trees, graphs,and heaps through third-party libraries and Frameworks.

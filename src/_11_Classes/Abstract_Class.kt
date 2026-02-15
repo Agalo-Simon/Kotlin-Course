@@ -11,7 +11,7 @@ abstract class Shape{
 }
 class Square(val side: Double): Shape(){
     override fun calculateArea(): Double {
-      return side * side;
+      return side * side
     }
 }
 
